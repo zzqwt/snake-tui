@@ -73,7 +73,7 @@ jobs:
           7z a "dist/${name}.zip" "./target/${{ matrix.target }}/release/snake-tui.exe"
           sha256sum "dist/${name}.zip" > "dist/${name}.zip.sha256"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.target }}
           path: dist/*
