@@ -11,7 +11,7 @@ repository = "https://github.com/zzqwt/snake-tui"
 crossterm = "0.28"
 directories = "5"
 rand = "0.8"
-ratatui = "0.29"
+ratatui = "0.30"
 
 [profile.release]
 codegen-units = 1
